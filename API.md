@@ -1,4 +1,3 @@
-# API
 Library provides three useful hooks to improve work with socket.io client in React app.
 ## useSocket
 Get socket.io instance wherever you want.
