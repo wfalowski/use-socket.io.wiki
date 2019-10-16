@@ -11,7 +11,7 @@ Setup use-socket.io library provider
 | Field | Type | Required | Description |
 |---|---|---|---|
 | url | string | yes | Socket server connection url |
-| options | string | yes | Socket.io connection options |
+| options | string | no | Socket.io connection options |
 | namespaces | Array<string> | no | Provide namespaces which you would like to be connected to |
 
 Provide socket.io client in application context.
