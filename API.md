@@ -40,6 +40,7 @@ emit(eventName, eventData); // emits event to the socket server
 |---|---|---|---|
 | options | object | no | useEmit hook options |
 | options.namespace | string | no | Use namespace connection |
+| options.compress | boolean | no | Should emit data be compressed |
 
 Returns socket.io emit method. [Docs](https://socket.io/docs/client-api/#socket-emit-eventName-%E2%80%A6args-ack)
 
